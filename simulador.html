@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <meta charset="utf-8">
+    <html lang="pt">
+        <title>Equilíbrio Verde</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="simulador.css">
+        <meta charset="UTF-8">
+   </head>
+        <body> 
+             <header>
+            <main>
+                <section class="botoes">
+                    <img src="imagens/EcoVerde.png" alt="Logo da Equilíbrio Verde" class="logo">
+                    <button onclick="paginaSimulador('simulador.html')" id="botoesp">Simulador ▼</button>
+                    <button onclick="paginaSoluções('soluções.html')" id="botoesp">Soluções ▼</button>
+                    <button onclick="paginaPanorama('panorama.html')" id="botoesp">Panorama ▼</button>
+                </section>
+            </main>
+        </header>
+
+        <section class="intro">
+        <h2 ><span style="color: #6B8E23;">Simulações de Impacto</span></h2>
+        <p  class="apresentacao" style="margin-left: -45px;">Espaço que busca calcular qual o tamanho do prejuízo da sua atividade.</p>
+        <div class="container">
+            <div class="pagina">
+        <h1 style="margin-top:20px; text-align: left; margin-left: -250px;">Simulação de
+            <div><span style="color: rgb(139, 215, 24); font-size: 45px;;">Impacto Ambiental</span></div> </h1>
+        <p class="pagina1">Preencha os dados abaixo para estimar  o impacto ambiental  da sua produção e receba insights para tornar suas práticas mais sustentáveis.</p>    
+    <img src="imagens/earth.png" alt="Logo da Equilíbrio Verde" class="earth">    
+    </div>
+        <div class="questionario">
+        <div class="perguntas">
+            <div class="titulo"><div class="box">
+            <img src="imagens/producao.png" class="folha"></div>
+            <label><span style="font-size: 23px; font-family: 'Miranda Sans', sans-serif; font-weight: bold; margin-top: 18px;">Tipo de produção:</span>
+                <div style="font-family: 'Miranda Sans', sans-serif; font-size: 13px;">Selecione o tipo de produção realizada</div>
+            </label>
+        <select id="producao">
+            <option value="20"> 🌱 Agricultura</option>
+            <option value="40">🐟 Pecuária</option>
+            <option value="60">🏭 Indústria</option>
+        </select></div>
+        </div>
+        <div class="perguntas">
+            <div class="titulo"><div class="box">
+            <img src="imagens/estatistica.png" class="estatistica"></div>
+            <label> <span style="font-size: 23px; font-family: 'Miranda Sans', sans-serif; font-weight: bold; margin-top: 20px;">
+                Quantidade produzida:</span>
+                <div style="font-family: 'Miranda Sans', sans-serif; font-size: 13px;">Informe a quantidade total produzida</div>
+            </label>
+        <input type="number" id="quantidade" placeholder="Ex: 500"><div class="kg">kg</div>
+    </div>
+        </div>
+        <div class="perguntas">
+            <div class="titulo"><div class="box">
+            <img src="imagens/sol.png" class="sol"></div>
+            <label> <span style="font-size: 23px; font-family: 'Miranda Sans', sans-serif; font-weight: bold; margin-top: 20px;">
+                Usa energia renovável?</span>
+                <div style="font-family: 'Miranda Sans', sans-serif; font-size: 13px;">Sua produção utiliza fontes de energia renovável</div>
+            </label>
+        <select id="energia">
+            <option value="-20">Sim</option>
+            <option value="30">Não</option>
+        </select>
+    </div>
+        </div>
+        <div class="perguntas">
+            <div class="titulo"><div class="box">
+            <img src="imagens/gota1.png" class="gota"></div>
+            <label> <span style="font-size: 23px; font-family: 'Miranda Sans', sans-serif; font-weight: bold; margin-top: 20px;">
+                Quantidade de água utilizada (litros):</span>
+                <div style="font-family: 'Miranda Sans', sans-serif; font-size: 13px;">Informe a quantidade total de água utilizada</div>
+            </label>
+         <input type="number" id="agua" placeholder="Ex: 1000"><div class="kg">L</div>
+    </div>
+        </div>
+        <div class="perguntas">
+            <div class="titulo"><div class="box">
+            <img src="imagens/caminhao.png" class="caminhao"></div>
+            <label> <span style="font-size: 23px; font-family: 'Miranda Sans', sans-serif; font-weight: bold; margin-top: 20px;">
+                Tipo de transporte</span>
+                <div style="font-family: 'Miranda Sans', sans-serif; font-size: 13px;">Selecione o principal meio de transporte utilizado</div>
+            </label>
+         <select id="transporte">
+            <option value="10">Elétrico</option>
+            <option value="25">Caminhão</option>
+            <option value="35">Navio</option>
+            <option value="50">Avião</option>
+        </select>
+    </div>
+        </div>
+        <div class="perguntas">
+            <div class="titulo"><div class="box">
+            <img src="imagens/agrotoxicos.png" class="agrotoxicos"></div>
+            <label> <span style="font-size: 23px; font-family: 'Miranda Sans', sans-serif; font-weight: bold; margin-top: 20px;">
+                Uso de agrotóxicos</span>
+                <div style="font-family: 'Miranda Sans', sans-serif; font-size: 13px;">Qual o nível de agrotóxicos na produção?</div>
+            </label>
+         <select id="agrotoxico">
+            <option value="10">Baixo</option>
+            <option value="30">Médio</option>
+            <option value="50">Alto</option>
+        </select></div>
+    </div>
+    <div>
+        
+        <button class="calcular" onclick="calcularImpacto()">Calcular Impacto Ambiental</button></div>
+        
+        </div>
+        </div>
+        <div id="resultado"></div>
+        </section>
+        <script src="simulador.js"></script>
+        <script src="script.js"></script>
+        </body>
+        <footer>
+            <span style="margin-top: -80px;"><img src="imagens/logofooter.png" alt="Logo da Equilíbrio Verde" class="logofooter"></span>
+         <h4><span style="margin-top: 80px;">Equilíbrio Verde</span></h4>
+            <p class="footerp">Buscando equilibrar o progresso e a natureza.</p>
+            <div class="links">
+                <a href="simulador.html">Simulador |</a>
+                <a href="soluções.html"> Soluções |</a>
+                <a href="panorama.html"> Panorama |</a>
+                <a href="index.html"> Início</a>
+            </div>
+            <p class="copy">&copy; 2026 Equilíbrio Verde. Todos os direitos reservados.</p>
+        </footer>
+        
+        </html>

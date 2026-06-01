@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <meta charset="utf-8">
+    <html lang="pt">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Equilíbrio Verde</title>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+   </head>
+        <body>
+            <header>
+            <main>
+                <section class="botoes">
+                    <img src="imagens/EcoVerde.png" alt="Logo da Equilíbrio Verde" class="logo">
+                    <button onclick="paginaSimulador('simulador.html')" id="botoesp">Simulador ▼</button>
+                    <button onclick="paginaSoluções('soluções.html')" id="botoesp">Soluções ▼</button>
+                    <button onclick="paginaPanorama('panorama.html')" id="botoesp">Panorama ▼</button>
+                </section>
+            </main>
+        </header>
+        <section class="intro">
+        <h2>Bem Vindo(a) ao <span style="color: #6B8E23;">Equilíbrio Verde!</span></h2>
+        <p  class="apresentacao" style="margin-left: -45px;">Tecnologia a favor da Terra.</p>
+        </section>
+        <h1>Agricultura inteligente, futuro sustentável.</h1>
+        <section class="botoes2">
+        <h6>Equilíbrio <span style="margin-left: 20px;">Verde  ⇨</span></h6>
+        <section class="Perg">
+        <button onclick="paginaPer('per.html')" id="botaoPer"><span style="font-size: 25px; font-weight: bold; ">Perguntas e Respostas</span>
+            <div><span style="color: #5ab507; font-weight: bold;">Perguntas e respostas do Equilíbrio Verde:</span> espaço que busca esclarecer dúvidas acerca dos objetivos, perspectivas e ferramentas do nosso website para com a sustentabilidade da Terra juntamente com a tecnologia.</div>
+        </button></section>
+        <section class="Simul">
+        <button onclick="paginaSimulador('simulador.html')" id="botaoSimulador"><span style="font-size: 25px; font-weight: bold; ">Simulação de Impacto</span>
+            <div><span style="color: #5ab507; font-weight: bold;">Simulação de impacto do Equilíbrio Verde:</span> espaço voltado para o calculo de impactos ambientais, consumo de água e emissão de CO2 dos meios de produção escolhidos pelo usuário.</div>
+        </button></section>
+        <section class="Solu"> 
+        <button onclick="paginaSoluções('soluções.html')" id="botaoSoluções"><span style="font-size: 25px; font-weight: bold; ">Tecnologias de Solução</span>
+            <div><span style="color: #5ab507; font-weight: bold;">Tecnologias de solução do Equilíbrio Verde:</span> espaço dedicado a apresentar alternativas de tecnologias mais sutentaveís para produção a fim de reduzir os impactos negativos no meio ambiente.</div>
+        </button></section>
+        <section class="Pano">
+        <button onclick="paginaPanorama('panorama.html')" id="botaoPanorama"><span style="font-size: 25px; font-weight: bold; ">Indíce Mundial</span>
+            <div><span style="color: #5ab507; font-weight: bold;">Indíce de produção mundial do Equilíbrio Verde:</span> espaço exclusivo para exibir dados e informações da produção agrícola e impactos ambientes no mundo.</div>
+        </button></section>
+        </section>
+        <section class="qualificacoes"><h3>O lugar perfeito para a sustentabilidade.</h3>
+        <section class="backp">
+        <p>✦ Sustentabilidade Ambiental</p>
+        <p>✦ Sustentabilidade Econômica</p>
+        <p>✦ Sustentabilidade Social</p>
+        <p>✦ Ecologia</p>
+        <p>✦ Ensinar Sustentabilidade</p>
+        <p>✦ Tecnologias de Conservação</p>
+        <p>✦ Impacto Ambiental</p>
+        <p>✦ Preservação do Meio Ambiente</p></section>
+        </section>
+        <div class="ladoalado">
+        <container class="quizcontainer">
+            <button id="mais">Comprometa-se com essa causa!</button>
+        <div>
+            <a href="https://maisagro.syngenta.com.br/inovacoes-e-tendencias/tecnologia-na-agricultura/" target="_blank" id="textoNoticia">
+        <button class="notícias"><img src="imagens/notícia1.png" alt="Notícia 1" id="imgNoticia1"><span style="margin-top: 30px;">Tecnologia na agricultura: inovações que estão transformando o campo</span></button></a>
+        </div>
+        <div>
+            <a href="https://www.embrapa.br/busca-de-noticias/-/noticia/102904946/artigo---a-incorporacao-de-novas-tecnologias-agricolas-na-era-do-conhecimento" target="_blank" id="textoNoticia">
+        <button class="notícias"><img src="imagens/notícia2.png" alt="Notícia 2" id="imgNoticia2"><span style="margin-top: 15px;">Artigo - A incorporação de novas tecnologias agrícolas na era do conhecimento</span></button></a>
+        </div>
+        <div>
+            <a href="https://noticiasdoagro.com.br/agricultura/" target="_blank" id="textoNoticia">
+        <button class="notícias"><img src="imagens/notícia3.png" alt="Notícia 3" id="imgNoticia3"><span style="margin-top: 40px;">Últimas Notícias sobre Agronegócios</span></button></a>
+        </div>
+        
+        </container>
+        <container class="noticiascontainer">
+        <section class="quiz1">
+            <img src="imagens/quiz.png" alt="Quiz Sustentável" class="quizimg">
+            <h7>Quiz Sustentável</h7>
+        </section>
+        <div id="pergunta"></div>
+        <section class="quiz">
+        <div><button class="alternativa" id="correta"><span class="caixa">□</span><span class="texto"></span></button></div>
+        <div><button class="alternativa" id="errada"><span class="caixa">□</span><span class="texto"></span></button>
+        <button class="espaço">''</button><button id="proxima">➧</button></div>
+        <div><button class="alternativa" id="errada"><span class="caixa">□</span><span class="texto"></span></button></div>
+        </section>
+        <div class="progresso">
+            <span class="bolinha ativa"></span>
+            <span class="bolinha"></span>
+            <span class="bolinha"></span>
+            <span class="bolinha"></span>
+            <span class="bolinha"></span>
+        </div>
+        <div><button id="resposta">Marcar Resposta</button></div>
+        </container>
+        </div>
+        <script src="script.js"></script>
+        </body>
+        <footer>
+            <span style="margin-top: -80px;"><img src="imagens/logofooter.png" alt="Logo da Equilíbrio Verde" class="logofooter"></span>
+         <h4><span style="margin-top: 80px;">Equilíbrio Verde</span></h4>
+            <p class="footerp">Buscando equilibrar o progresso e a natureza.</p>
+            <div class="links">
+                <a href="simulador.html">Simulador |</a>
+                <a href="soluções.html"> Soluções |</a>
+                <a href="panorama.html"> Panorama |</a>
+                <a href="index.html"> Início</a>
+            </div>
+            <p class="copy">&copy; 2026 Equilíbrio Verde. Todos os direitos reservados.</p>
+        </div>
+        </footer>
+        </html>

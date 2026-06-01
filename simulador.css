@@ -1,0 +1,412 @@
+@import url('https://fonts.googleapis.com/css2?family=Miranda+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+ 
+ header{
+    background-color:  #fdfffc;
+    display: flex;
+    align-items: center;
+    height: 100px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.5);
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%;
+    z-index: 1000;  
+}
+
+.intro{
+    height: 170px;
+    border: none;
+    padding-top: 20px;
+    background-image: url(imagens/background.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    margin-top: 100px;
+}
+
+body{
+    background-color: #f0f4ee;;
+}
+
+#botoesp{
+    display: block;
+    border: none;
+    font-weight: bold;
+    background-color: transparent;
+    font-size: 19px;
+    color: #5ab507;
+    font-family: "Miranda Sans", sans-serif;
+}
+
+#botoesp:hover{
+    cursor: pointer;
+    color: rgb(40, 113, 230);
+    text-decoration: underline;
+}
+
+.botoes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.apresentacao{
+    text-align: center;
+    font-size: 20px;
+    font-family: "Miranda Sans", sans-serif;
+    color: white;
+    font-weight: bold;
+}
+
+h2{
+    text-align: center;
+    font-family: "Miranda Sans", sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+}
+
+h1{
+    text-align: center;
+    font-weight: 1500;
+    font-family: "Miranda Sans", sans-serif;
+    margin-bottom: 40px;
+    margin-top: 50px;
+    font-size: 35px;
+    color: #4a6711;
+}
+
+.logo{
+    max-width: 100%;
+    width: 210px;
+    height: 140px;
+    margin-left: 110px;
+    margin-right: 200px;
+}
+
+.ladoalado{
+    display: flex;
+    justify-content: center;
+}
+
+.abas{
+    border-radius: 30px;
+    width: 300px;
+    height: 290px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 40px;
+    padding-top: 30px;
+    margin-left: 50px;
+    font-family: "Miranda Sans", sans-serif;
+    box-shadow: 7px 7px 10px rgba(0,0,0,0.3);
+    border-color: transparent;
+    background-color: white;
+}
+
+.abas:hover{
+    cursor: pointer;
+    box-shadow: 0px 0px 0px rgba(0,0,0,0.0);
+}
+
+.abas:active{
+    box-shadow: 0px 0px 0px rgba(0,0,0,0.0);
+}
+
+footer {
+    background-color: #5ab507;
+    color: white;
+    height:270px;
+    margin-top: 830px;
+}
+
+h4{
+    font-family: "Miranda Sans", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 130px;
+    margin-top: -60px;
+}
+
+.logofooter{
+    max-width: 100%;
+    display: block;
+    width: 350px; 
+    height: 250px;
+    margin-left: 80px;
+}
+
+.footerp{
+    margin-left: 1100px;
+    font-family: "Miranda Sans", sans-serif;
+    margin-top: -160px;
+}
+
+.links{
+    margin-top: 0px;
+    font-family: "Miranda Sans", sans-serif;
+    margin-left: 1140px;
+}
+
+.copy{
+    margin-top: -90px;
+    font-family: "Miranda Sans", sans-serif;
+    font-size: 10px;
+    margin-left: 1180px;
+    margin-top: 20px;
+}
+
+.perguntas{
+    font-family: "Miranda Sans", sans-serif;
+    font-size: 30px;
+    margin-left: 130px;
+    margin-left: 230px;
+}
+
+
+.questionario{
+    width:760px;
+    height:620px;
+    background-color:white;
+    border:none;
+    border-radius:25px;
+    box-shadow:4px 0px 15px rgba(0,0,0,0.2);
+    padding:15px;
+    margin-top: -20px;
+    box-sizing:border-box;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    margin-left:10px;
+}
+
+.titulo{
+    display:flex;
+    align-items:center;
+    gap: 5px;
+}
+
+
+.perguntas{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.titulo{
+    width:620px;
+    display:flex;
+    align-items:center;
+}
+
+.box{
+    width:55px;
+    height:55px;
+    flex-shrink:0;
+    background-color: #e2ffba79;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-left: -100px;
+    border-radius:10px;
+    margin-right:12px;
+}
+
+.titulo label{
+    width:320px;
+
+    display:flex;
+    flex-direction:column;
+
+    margin-right:auto;
+}
+
+.titulo label div{
+    margin-top:3px;
+}
+
+.titulo select,
+.titulo input{
+    width:180px;
+    height:38px;
+    margin-left:auto;
+    flex-shrink:0;
+}
+
+.titulo button{
+    margin-left:10px;
+    height:38px;
+}
+
+.folha{
+    width:35px;
+    height:35px;
+    object-fit:contain;
+    filter: brightness(0) saturate(100%)
+    invert(52%) sepia(97%)
+    saturate(1200%) hue-rotate(45deg)
+    brightness(95%) contrast(95%);
+}
+
+.estatistica{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+    filter: brightness(0) saturate(100%)
+    invert(52%) sepia(97%)
+    saturate(1200%) hue-rotate(45deg)
+    brightness(95%) contrast(95%);
+}
+
+.sol{
+    width:35px;
+    height:35px;
+    object-fit:contain;
+    filter: brightness(0) saturate(100%)
+    invert(52%) sepia(97%)
+    saturate(1200%) hue-rotate(45deg)
+    brightness(95%) contrast(95%);
+}
+
+.gota{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    filter: brightness(0) saturate(100%)
+    invert(52%) sepia(97%)
+    saturate(1200%) hue-rotate(45deg)
+    brightness(95%) contrast(95%);
+}
+
+.caminhao{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+    filter: brightness(0) saturate(100%)
+    invert(52%) sepia(97%)
+    saturate(1200%) hue-rotate(45deg)
+    brightness(95%) contrast(95%);
+}
+
+.agrotoxicos{
+    width:35px;
+    height:35px;
+    object-fit:contain;
+    filter: brightness(0) saturate(100%)
+    invert(52%) sepia(97%)
+    saturate(1200%) hue-rotate(45deg)
+    brightness(95%) contrast(95%);
+}
+
+#producao{
+    width: 220px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+#energia{
+    width: 220px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+#transporte{
+    width: 220px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+#agrotoxico{
+    width: 220px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+#quantidade{
+    width: 173px;
+    height: 50px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+#agua{
+    width: 173px;
+    height: 50px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+.kg{
+    width:40px;
+    height:57px;
+    background-color: #cbcbcba8;
+    font-size: 18px;
+    text-align: center;
+    margin-left: -5px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    font-family: "Miranda Sans", sans-serif;
+}
+
+.calcular{
+    width: 740px;
+    margin-top: 15px;
+    height: 50px;
+    border-radius: 20px;
+    background-color: rgb(101, 230, 31);
+    border:none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Miranda Sans", sans-serif;
+    position: relative;
+    z-index: 9999;
+}
+
+.container{
+    display: flex;
+    margin-top: 130px;
+}
+
+.pagina{
+    width:720px;
+    height:620px;
+    background-color:transparent;
+    border:none;
+    border-radius:25px;
+    padding:15px;
+    margin-top: -20px;
+    box-sizing:border-box;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    margin-left:10px;
+}
+
+.pagina1{
+    margin-left: -150px;
+    margin-top:-15px;
+    width: 500px;
+    font-size: 18px;
+    font-family: "Miranda Sans", sans-serif;
+}
+
+.earth{
+    width: 790px;
+    height: 400px;
+}
+
+#resultado{
+   font-size: 18px;
+    font-family: "Miranda Sans", sans-serif; 
+    text-align: center;
+    height: 130px;
+    
+}

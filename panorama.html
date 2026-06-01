@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <meta charset="utf-8">
+    <html lang="pt">
+        <title>Equilíbrio Verde</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="panorama.css">
+        <meta charset="UTF-8">
+   </head>
+        <body>
+             <header>
+            <main>
+                <section class="botoes">
+                    <img src="imagens/EcoVerde.png" alt="Logo da Equilíbrio Verde" class="logo">
+                    <button onclick="paginaSimulador('simulador.html')" id="botoesp">Simulador ▼</button>
+                    <button onclick="paginaSoluções('soluções.html')" id="botoesp">Soluções ▼</button>
+                    <button onclick="paginaPanorama('panorama.html')" id="botoesp">Panorama ▼</button>
+                </section>
+            </main>
+        </header>
+        <section class="intro">
+        <h2><span style="color: #6B8E23;">Panorama Mundial</span></h2>
+        <p  class="apresentacao" style="margin-left: -45px;">Dados (aproximados) globais sobre sustentabilidade e impacto ambiental.</p>
+        
+        <div class="container-globo">
+            <div id="globo"></div>
+    <div id="painel">
+        <h2 id="nomePaís"></h2>
+        <div style="display: flex;"><p class="emissao1" ></p>
+        <p id="emissao"></p></div>
+        <div style="display: flex;"><p class="desmatamento1" ></p>
+        <p id="desmatamento"></p></div>
+        <div style="display: flex;"><p class="consumo1"></p><p id="consumo"></p></div>
+        <div style="display: flex;"><p class="energia1"></p><p id="energia"></p></div>
+        <div style="display: flex;"><p class="impacto1"></p><p id="impacto"></p></div>
+        <div style="display: flex;"><p class="tecnologia1"></p><p id="tecnologia"></p></div>
+        </div>
+        </div>
+        <script src="//unpkg.com/globe.gl"></script>
+        <script src="panorama.js"></script>
+        <script src="script.js"></script>
+        </body>
+       <footer>
+            <span style="margin-top: -80px;"><img src="imagens/logofooter.png" alt="Logo da Equilíbrio Verde" class="logofooter"></span>
+         <h4><span style="margin-top: 80px;">Equilíbrio Verde</span></h4>
+            <p class="footerp">Buscando equilibrar o progresso e a natureza.</p>
+            <div class="links">
+                <a href="simulador.html">Simulador |</a>
+                <a href="soluções.html"> Soluções |</a>
+                <a href="panorama.html"> Panorama |</a>
+                <a href="index.html"> Início</a>
+            </div>
+            <p class="copy">&copy; 2026 Equilíbrio Verde. Todos os direitos reservados.</p>
+        </div>
+        </footer>
+        </html>
